@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="pjfn" mvid="9ae7dca20b874e208dd86e01f1989366">
+  <java-to-managed>
+    <entry java-name="crc645d94692cf4517bcb/MainActivity" managed-name="pjfn.MainActivity, pjfn" managed-type-token-id="33554450" />
+    <entry java-name="crc645d94692cf4517bcb/MainApplication" managed-name="pjfn.MainApplication, pjfn" managed-type-token-id="33554451" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc645d94692cf4517bcb/MainActivity" managed-name="pjfn.MainActivity, pjfn" managed-type-token-id="33554450" />
+    <entry java-name="crc645d94692cf4517bcb/MainApplication" managed-name="pjfn.MainApplication, pjfn" managed-type-token-id="33554451" />
+  </managed-to-java>
+</api>

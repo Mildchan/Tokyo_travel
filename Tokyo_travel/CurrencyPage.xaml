@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="pjfn.CurrencyPage"
+    Title="Currency"
+    BackgroundColor="#F3F4F6">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="32">
+
+            <!-- HEADER -->
+            <VerticalStackLayout Padding="24,56,24,24" Spacing="8">
+                <Label
+                    x:Name="HeaderTitle"
+                    Text="THB to JPY"
+                    FontSize="32"
+                    FontAttributes="Bold"
+                    TextColor="#111827"/>
+
+                <Label
+                    x:Name="HeaderSubtitle"
+                    Text="Thai Baht to Japanese Yen"
+                    FontSize="15"
+                    TextColor="#6B7280"/>
+            </VerticalStackLayout>
+
+            <!-- CARD -->
+            <VerticalStackLayout Padding="16">
+                <Border
+                    StrokeShape="RoundRectangle 24"
+                    BackgroundColor="White"
+                    Padding="24">
+
+                    <VerticalStackLayout Spacing="28">
+
+                        <Button
+                            Text="Switch Currency"
+                            Clicked="OnToggleClicked"
+                            BackgroundColor="#EEF2FF"
+                            TextColor="#1E3A8A"
+                            FontAttributes="Bold"
+                            CornerRadius="16"/>
+
+                        <Label
+                            x:Name="RateLabel"
+                            Text="1 THB = 5.03 JPY"
+                            FontSize="14"
+                            FontAttributes="Bold"
+                            TextColor="#374151"
+                            HorizontalOptions="Center"/>
+
+                        <VerticalStackLayout Spacing="8">
+                            <Label
+                                x:Name="InputLabel"
+                                Text="Amount (THB)"
+                                FontSize="14"
+                                TextColor="#6B7280"/>
+
+                            <Entry
+                                x:Name="InputEntry"
+                                Keyboard="Numeric"
+                                Placeholder="Enter amount"
+                                FontSize="20"
+                                TextChanged="OnValueChanged"/>
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Spacing="8">
+                            <Label
+                                x:Name="ResultLabelTitle"
+                                Text="Converted Amount (JPY)"
+                                FontSize="14"
+                                TextColor="#6B7280"/>
+
+                            <Label
+                                x:Name="ResultLabel"
+                                Text="0"
+                                FontSize="34"
+                                FontAttributes="Bold"
+                                TextColor="#111827"
+                                HorizontalOptions="Center"/>
+                        </VerticalStackLayout>
+
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

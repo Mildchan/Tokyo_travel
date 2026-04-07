@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="pjfn.PlacesPage"
+    BackgroundColor="#F4F4F4"
+    Title="สถานที่ท่องเที่ยว">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="24">
+
+            <!-- HEADER -->
+            <VerticalStackLayout Spacing="6">
+                <Label Text="สถานที่ท่องเที่ยวในโตเกียว"
+                       FontSize="26"
+                       FontAttributes="Bold"/>
+                <Label Text="แลนด์มาร์กยอดนิยม · เที่ยวได้ทั้งปี"
+                       FontSize="14"
+                       TextColor="Gray"/>
+            </VerticalStackLayout>
+
+            <!-- Tokyo Tower -->
+            <Border StrokeShape="RoundRectangle 22"
+                    BackgroundColor="White"
+                    Stroke="#E0E0E0">
+                <VerticalStackLayout>
+                    <Image Source="tokyo_tower.jpg"
+                           HeightRequest="200"
+                           Aspect="AspectFill"/>
+
+                    <VerticalStackLayout Padding="16" Spacing="6">
+                        <Label Text="Tokyo Tower 🗼"
+                               FontSize="18"
+                               FontAttributes="Bold"/>
+                        <Label Text="หอคอยสัญลักษณ์ของโตเกียว ชมวิวเมืองแบบพาโนรามา โดยเฉพาะช่วงกลางคืนสวยมาก"
+                               FontSize="14"
+                               TextColor="#555"/>
+                        <Label Text="📍 Minato, Tokyo"
+                               FontSize="13"
+                               TextColor="Gray"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Shibuya -->
+            <Border StrokeShape="RoundRectangle 22"
+                    BackgroundColor="White"
+                    Stroke="#E0E0E0">
+                <VerticalStackLayout>
+                    <Image Source="shibuya.jpg"
+                           HeightRequest="200"
+                           Aspect="AspectFill"/>
+
+                    <VerticalStackLayout Padding="16" Spacing="6">
+                        <Label Text="Shibuya Crossing 🚦"
+                               FontSize="18"
+                               FontAttributes="Bold"/>
+                        <Label Text="แยกทางม้าลายที่พลุกพล่านที่สุดในโลก แหล่งช้อปปิ้ง วัยรุ่น และคาเฟ่"
+                               FontSize="14"
+                               TextColor="#555"/>
+                        <Label Text="📍 Shibuya, Tokyo"
+                               FontSize="13"
+                               TextColor="Gray"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Sensoji -->
+            <Border StrokeShape="RoundRectangle 22"
+                    BackgroundColor="White"
+                    Stroke="#E0E0E0">
+                <VerticalStackLayout>
+                    <Image Source="sensoji.jpg"
+                           HeightRequest="200"
+                           Aspect="AspectFill"/>
+
+                    <VerticalStackLayout Padding="16" Spacing="6">
+                        <Label Text="Sensoji Temple ⛩️"
+                               FontSize="18"
+                               FontAttributes="Bold"/>
+                        <Label Text="วัดเก่าแก่ที่สุดในโตเกียว เดินเล่นถนนนากามิเสะ ชิมขนมญี่ปุ่นดั้งเดิม"
+                               FontSize="14"
+                               TextColor="#555"/>
+                        <Label Text="📍 Asakusa, Tokyo"
+                               FontSize="13"
+                               TextColor="Gray"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Meiji Shrine -->
+            <Border StrokeShape="RoundRectangle 22"
+                    BackgroundColor="White"
+                    Stroke="#E0E0E0">
+                <VerticalStackLayout>
+                    <Image Source="meiji.jpg"
+                           HeightRequest="200"
+                           Aspect="AspectFill"/>
+
+                    <VerticalStackLayout Padding="16" Spacing="6">
+                        <Label Text="Meiji Shrine 🌿"
+                               FontSize="18"
+                               FontAttributes="Bold"/>
+                        <Label Text="ศาลเจ้ากลางป่าใจเมือง เหมาะกับการเดินเล่น พักผ่อน และขอพร"
+                               FontSize="14"
+                               TextColor="#555"/>
+                        <Label Text="📍 Harajuku, Tokyo"
+                               FontSize="13"
+                               TextColor="Gray"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Shinjuku Gyoen -->
+            <Border StrokeShape="RoundRectangle 22"
+                    BackgroundColor="White"
+                    Stroke="#E0E0E0">
+                <VerticalStackLayout>
+                    <Image Source="shinjuku_gyoen.jpg"
+                           HeightRequest="200"
+                           Aspect="AspectFill"/>
+
+                    <VerticalStackLayout Padding="16" Spacing="6">
+                        <Label Text="Shinjuku Gyoen 🌸"
+                               FontSize="18"
+                               FontAttributes="Bold"/>
+                        <Label Text="สวนสวยใจกลางเมือง จุดชมซากุระยอดนิยม และสวนสไตล์ญี่ปุ่น–ยุโรป"
+                               FontSize="14"
+                               TextColor="#555"/>
+                        <Label Text="📍 Shinjuku, Tokyo"
+                               FontSize="13"
+                               TextColor="Gray"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Akihabara -->
+            <Border StrokeShape="RoundRectangle 22"
+                    BackgroundColor="White"
+                    Stroke="#E0E0E0">
+                <VerticalStackLayout>
+                    <Image Source="akihabara.jpg"
+                           HeightRequest="200"
+                           Aspect="AspectFill"/>
+
+                    <VerticalStackLayout Padding="16" Spacing="6">
+                        <Label Text="Akihabara 🎮"
+                               FontSize="18"
+                               FontAttributes="Bold"/>
+                        <Label Text="ย่านอิเล็กทรอนิกส์ อนิเมะ เกม และวัฒนธรรมโอตาคุชื่อดัง"
+                               FontSize="14"
+                               TextColor="#555"/>
+                        <Label Text="📍 Chiyoda, Tokyo"
+                               FontSize="13"
+                               TextColor="Gray"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Ikebukuro -->
+            <Border StrokeShape="RoundRectangle 22"
+                    BackgroundColor="White"
+                    Stroke="#E0E0E0">
+                <VerticalStackLayout>
+                    <Image Source="ikebukuro.jpg"
+                           HeightRequest="200"
+                           Aspect="AspectFill"/>
+
+                    <VerticalStackLayout Padding="16" Spacing="6">
+                        <Label Text="Ikebukuro 🏙️"
+                               FontSize="18"
+                               FontAttributes="Bold"/>
+                        <Label Text="ศูนย์รวมช้อปปิ้ง ห้างใหญ่ และ Pokémon Center"
+                               FontSize="14"
+                               TextColor="#555"/>
+                        <Label Text="📍 Toshima, Tokyo"
+                               FontSize="13"
+                               TextColor="Gray"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Tokyo Skytree -->
+            <Border StrokeShape="RoundRectangle 22"
+                    BackgroundColor="White"
+                    Stroke="#E0E0E0">
+                <VerticalStackLayout>
+                    <Image Source="skytree.jpg"
+                           HeightRequest="200"
+                           Aspect="AspectFill"/>
+
+                    <VerticalStackLayout Padding="16" Spacing="6">
+                        <Label Text="Tokyo Skytree 🌌"
+                               FontSize="18"
+                               FontAttributes="Bold"/>
+                        <Label Text="หอคอยที่สูงที่สุดในญี่ปุ่น ชมวิว 360° และมีห้าง Solamachi"
+                               FontSize="14"
+                               TextColor="#555"/>
+                        <Label Text="📍 Sumida, Tokyo"
+                               FontSize="13"
+                               TextColor="Gray"/>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage> 
+
+

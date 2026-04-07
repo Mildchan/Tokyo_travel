@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="pjfn.HomePage"
+    BackgroundColor="#F5F5F5"
+    NavigationPage.HasNavigationBar="False">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="40">
+
+            <!-- HEADER (Minimal) -->
+            <Grid HeightRequest="100">
+
+                <VerticalStackLayout Padding="24"
+                                     VerticalOptions="Center">
+                    <Label Text="Tokyo Guide"
+                           FontSize="30"
+                           FontAttributes="Bold"
+                           TextColor="Black"/>
+                    <Label Text="วางแผนเที่ยวญี่ปุ่น ได้ง่ายในแอปเดียว"
+                           FontSize="15"
+                           TextColor="Black"
+                           Opacity="0.9"/>
+                </VerticalStackLayout>
+            </Grid>
+
+            <!-- CARDS -->
+            <VerticalStackLayout Padding="16"
+                                 Spacing="20"
+                                 Margin="0,-32,0,0">
+
+                <!-- Places -->
+                <Border StrokeShape="RoundRectangle 24"
+                        BackgroundColor="White"
+                        Stroke="#E0E0E0">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="GoPlaces"/>
+                    </Border.GestureRecognizers>
+
+                    <VerticalStackLayout>
+                        <Image Source="places_card.jpg"
+                               HeightRequest="180"
+                               Aspect="AspectFill"/>
+
+                        <HorizontalStackLayout Padding="16" Spacing="12">
+                            <Label Text="🗼" FontSize="24"/>
+                            <VerticalStackLayout>
+                                <Label Text="สถานที่ท่องเที่ยว"
+                                       FontSize="18"
+                                       FontAttributes="Bold"/>
+                                <Label Text="แลนด์มาร์ก · จุดถ่ายรูป"
+                                       FontSize="14"
+                                       TextColor="Gray"/>
+                            </VerticalStackLayout>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Transport -->
+                <Border StrokeShape="RoundRectangle 24"
+                        BackgroundColor="White"
+                        Stroke="#E0E0E0">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="GoTransport"/>
+                    </Border.GestureRecognizers>
+
+                    <VerticalStackLayout>
+                        <Image Source="train_card.jpg"
+                               HeightRequest="180"
+                               Aspect="AspectFill"/>
+
+                        <HorizontalStackLayout Padding="16" Spacing="12">
+                            <Label Text="🚆" FontSize="24"/>
+                            <VerticalStackLayout>
+                                <Label Text="การเดินทางรถไฟในโตเกียว"
+                                       FontSize="18"
+                                       FontAttributes="Bold"/>
+                                <Label Text="JR · Metro · สายรถไฟ"
+                                       FontSize="14"
+                                       TextColor="Gray"/>
+                            </VerticalStackLayout>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Border>
+                <!-- Game -->
+                <Border StrokeShape="RoundRectangle 24"
+        BackgroundColor="White"
+        Stroke="#E0E0E0"
+        Shadow="0,4,10,#20000000">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="GoGame"/>
+                    </Border.GestureRecognizers>
+
+                    <VerticalStackLayout>
+
+                        <!-- Image -->
+                        <Image Source="game_card.jpg"
+               HeightRequest="180"
+               Aspect="AspectFill"/>
+
+                        <!-- Content -->
+                        <HorizontalStackLayout Padding="16" Spacing="12">
+                            <Label Text="🎮" FontSize="24"/>
+
+                            <VerticalStackLayout Spacing="2">
+                                <Label Text="เกมทายเขตที่ใช่สำหรับคุณ"
+                       FontSize="18"
+                       FontAttributes="Bold"/>
+                                <Label Text="ตอบคำถาม แล้วรู้เลยควรไปเขตไหน"
+                       FontSize="14"
+                       TextColor="Gray"/>
+                            </VerticalStackLayout>
+                        </HorizontalStackLayout>
+
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Currency -->
+                <Border StrokeShape="RoundRectangle 24"
+                        BackgroundColor="White"
+                        Stroke="#E0E0E0">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="GoCurrency"/>
+                    </Border.GestureRecognizers>
+
+                    <VerticalStackLayout>
+                        <Image Source="money_card.jpg"
+                               HeightRequest="180"
+                               Aspect="AspectFill"/>
+
+                        <HorizontalStackLayout Padding="16" Spacing="12">
+                            <Label Text="💴" FontSize="24"/>
+                            <VerticalStackLayout>
+                                <Label Text="แปลงค่าเงิน"
+                                       FontSize="18"
+                                       FontAttributes="Bold"/>
+                                <Label Text="เยน ↔ บาท"
+                                       FontSize="14"
+                                       TextColor="Gray"/>
+                            </VerticalStackLayout>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+                </Border>
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+

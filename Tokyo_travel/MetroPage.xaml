@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="pjfn.MetroPage"
+    Title="Tokyo Metro"
+    BackgroundColor="#F4F4F4">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="28">
+
+            <!-- HEADER -->
+            <VerticalStackLayout Padding="24,48,24,20" Spacing="8">
+                <Label Text="Tokyo Metro Lines"
+                       FontSize="32"
+                       FontAttributes="Bold"
+                       TextColor="#222"/>
+                <Label Text="รถไฟใต้ดินสายหลักในโตเกียว"
+                       FontSize="15"
+                       TextColor="#777"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Padding="16" Spacing="24">
+
+                <!-- ===== GINZA ===== -->
+                <Border StrokeShape="RoundRectangle 24"
+                        BackgroundColor="White"
+                        Padding="18">
+                    <VerticalStackLayout Spacing="14">
+
+                        <Label Text="Ginza Line（G）"
+                               FontSize="22"
+                               FontAttributes="Bold"
+                               TextColor="#FF9800"/>
+
+                        <Label Text="สายรถไฟใต้ดินสายแรกของญี่ปุ่น"
+                               FontSize="14"
+                               TextColor="#666"/>
+
+                        <Label FontSize="13"
+                               TextColor="#444"
+                               Text="G01 Asakusa • G02 Tawaramachi • G03 Inaricho • G04 Ueno • G05 Ueno-Hirokoji • G06 Suehirocho • G07 Kanda • G08 Mitsukoshimae • G09 Nihombashi • G10 Kyobashi • G11 Ginza • G12 Shimbashi • G13 Toranomon • G14 Aoyama-itchome • G15 Omotesando • G16 Shibuya"/>
+
+                        <Image Source="ginza_map.png"
+                               HeightRequest="180"
+                               Aspect="AspectFit"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- ===== MARUNOUCHI ===== -->
+                <Border StrokeShape="RoundRectangle 24"
+                        BackgroundColor="White"
+                        Padding="18">
+                    <VerticalStackLayout Spacing="14">
+
+                        <Label Text="Marunouchi Line（M）"
+                               FontSize="22"
+                               FontAttributes="Bold"
+                               TextColor="#E53935"/>
+
+                        <Label Text="สายสีแดง เชื่อมโตเกียว–ชินจูกุ"
+                               FontSize="14"
+                               TextColor="#666"/>
+
+                        <Label FontSize="13"
+                               TextColor="#444"
+                               Text="M01 Ogikubo • M02 Minami-Asagaya • M03 Shin-Koenji • M04 Higashi-Koenji • M05 Shin-Nakano • M06 Nakano-Sakaue • M07 Nishi-Shinjuku • M08 Shinjuku • M09 Shinjuku-sanchome • M10 Shinjuku-gyoemmae • M11 Yotsuya-sanchome • M12 Yotsuya • M13 Akasaka-mitsuke • M14 Ginza • M15 Tokyo • M16 Otemachi • M17 Awajicho • M18 Ochanomizu • M19 Korakuen • M20 Myogadani • M21 Shin-Otsuka • M22 Ikebukuro"/>
+
+                        <Image Source="marunouchi_map.png"
+                               HeightRequest="180"
+                               Aspect="AspectFit"/>
+                    </VerticalStackLayout>
+                </Border>
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

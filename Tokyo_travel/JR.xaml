@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="pjfn.JR"
+    Title="JR"
+    BackgroundColor="#F4F4F4"
+    >
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="28">
+
+            <!-- HEADER -->
+            <VerticalStackLayout Padding="24,48,24,20" Spacing="8">
+                <Label
+                    Text="JR Tokyo Lines"
+                    FontSize="32"
+                    FontAttributes="Bold"
+                    TextColor="#222"/>
+                <Label
+                    Text="สายรถไฟ JR หลักในเขตโตเกียว"
+                    FontSize="15"
+                    TextColor="#777"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Padding="16" Spacing="24">
+
+                <!-- ================= YAMANOTE ================= -->
+                <Border StrokeShape="RoundRectangle 24"
+                        BackgroundColor="White"
+                        Padding="18">
+                    <VerticalStackLayout Spacing="14">
+
+                        <Label Text="Yamanote Line（JY）"
+                               FontSize="22"
+                               FontAttributes="Bold"
+                               TextColor="#4CAF50"/>
+
+                        <Label Text="สายวงกลมรอบใจกลางโตเกียว"
+                               FontSize="14"
+                               TextColor="#666"/>
+
+                        <Label FontSize="13"
+                               TextColor="#444"
+                               Text="JY01 Tokyo • JY02 Kanda • JY03 Akihabara • JY04 Okachimachi • JY05 Ueno • JY06 Uguisudani • JY07 Nippori • JY08 Nishi-Nippori • JY09 Tabata • JY10 Komagome • JY11 Sugamo • JY12 Otsuka • JY13 Ikebukuro • JY14 Mejiro • JY15 Takadanobaba • JY16 Shin-Okubo • JY17 Shinjuku • JY18 Yoyogi • JY19 Harajuku • JY20 Shibuya • JY21 Ebisu • JY22 Meguro • JY23 Gotanda • JY24 Osaki • JY25 Shinagawa • JY26 Takanawa Gateway • JY27 Tamachi"/>
+
+                        <Image Source="yamanote_map.png"
+                               HeightRequest="180"
+                               Aspect="AspectFit"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- ================= CHUO ================= -->
+                <Border StrokeShape="RoundRectangle 24"
+                        BackgroundColor="White"
+                        Padding="18">
+                    <VerticalStackLayout Spacing="14">
+
+                        <Label Text="Chuo Line Rapid（JC）"
+                               FontSize="22"
+                               FontAttributes="Bold"
+                               TextColor="#FF9800"/>
+
+                        <Label Text="สายด่วนฝั่งตะวันออก–ตะวันตก"
+                               FontSize="14"
+                               TextColor="#666"/>
+
+                        <Label FontSize="13"
+                               TextColor="#444"
+                               Text="JC01 Tokyo • JC02 Kanda • JC03 Ochanomizu • JC04 Yotsuya • JC05 Shinjuku • JC06 Nakano • JC07 Koenji • JC08 Asagaya • JC09 Ogikubo • JC10 Nishi-Ogikubo • JC11 Kichijoji • JC12 Mitaka"/>
+
+                        <Image Source="chuo_map.png"
+                               HeightRequest="180"
+                               Aspect="AspectFit"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- ================= SOBU ================= -->
+                <Border StrokeShape="RoundRectangle 24"
+                        BackgroundColor="White"
+                        Padding="18">
+                    <VerticalStackLayout Spacing="14">
+
+                        <Label Text="Sobu Line Local（JB）"
+                               FontSize="22"
+                               FontAttributes="Bold"
+                               TextColor="#FBC02D"/>
+
+                        <Label Text="สายท้องถิ่นผ่านใจกลางโตเกียว"
+                               FontSize="14"
+                               TextColor="#666"/>
+
+                        <Label FontSize="13"
+                               TextColor="#444"
+                               Text="JB01 Mitaka • JB02 Kichijoji • JB03 Nishi-Ogikubo • JB04 Ogikubo • JB05 Asagaya • JB06 Koenji • JB07 Nakano • JB08 Higashi-Nakano • JB09 Okubo • JB10 Shinjuku • JB11 Yoyogi • JB12 Sendagaya • JB13 Shinanomachi • JB14 Yotsuya • JB15 Ichigaya • JB16 Iidabashi • JB17 Suidobashi • JB18 Ochanomizu • JB19 Akihabara • JB20 Asakusabashi • JB21 Ryogoku • JB22 Kinshicho"/>
+
+                        <Image Source="sobu_map.png"
+                               HeightRequest="180"
+                               Aspect="AspectFit"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- ================= KEIHIN TOHOKU ================= -->
+                <Border StrokeShape="RoundRectangle 24"
+                        BackgroundColor="White"
+                        Padding="18">
+                    <VerticalStackLayout Spacing="14">
+
+                        <Label Text="Keihin–Tohoku Line（JK）"
+                               FontSize="22"
+                               FontAttributes="Bold"
+                               TextColor="#2196F3"/>
+
+                        <Label Text="เชื่อมไซตามะ – โตเกียว – โยโกฮาม่า"
+                               FontSize="14"
+                               TextColor="#666"/>
+
+                        <Label FontSize="13"
+                               TextColor="#444"
+                               Text="JK26 Akabane • JK25 Higashi-Jujo • JK24 Oji • JK23 Tabata • JK22 Nippori • JK21 Ueno • JK20 Okachimachi • JK19 Akihabara • JK18 Kanda • JK17 Tokyo • JK16 Yurakucho • JK15 Shinbashi • JK14 Hamamatsucho • JK13 Tamachi • JK12 Shinagawa"/>
+
+                        <Image Source="keihin_map.png"
+                               HeightRequest="180"
+                               Aspect="AspectFit"/>
+                    </VerticalStackLayout>
+                </Border>
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+
+

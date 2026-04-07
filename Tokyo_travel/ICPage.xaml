@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="pjfn.ICPage"
+    Title="IC Card"
+    BackgroundColor="#F4F4F4">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="28">
+
+            <VerticalStackLayout Padding="24,48,24,20" Spacing="8">
+                <Label Text="IC Cards"
+                       FontSize="32"
+                       FontAttributes="Bold"
+                       TextColor="#222"/>
+                <Label Text="บัตรเดินทางอัจฉริยะในญี่ปุ่น"
+                       FontSize="15"
+                       TextColor="#777"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Padding="16" Spacing="24">
+
+                <Border StrokeShape="RoundRectangle 24"
+                        BackgroundColor="White"
+                        Padding="18">
+                    <VerticalStackLayout Spacing="14">
+
+                        <Label Text="Suica"
+                               FontSize="22"
+                               FontAttributes="Bold"
+                               TextColor="#4CAF50"/>
+
+                        <Label Text="ใช้ได้กับรถไฟเกือบทุกสาย"
+                               FontSize="14"
+                               TextColor="#666"/>
+
+                        <Label FontSize="13"
+                               TextColor="#444"
+                               Text="ใช้ขึ้น JR, Metro, Toei • ใช้จ่ายร้านสะดวกซื้อ • เติมเงินได้ที่สถานี"/>
+
+                        <Image Source="suica_card.jpg"
+                               HeightRequest="180"
+                               Aspect="AspectFit"/>
+                    </VerticalStackLayout>
+
+                    
+
+                       
+                </Border>
+
+                <Border StrokeShape="RoundRectangle 24"
+        BackgroundColor="White"
+        Padding="18">
+                    <VerticalStackLayout Spacing="14">
+
+                        <Label Text="PASMO"
+               FontSize="22"
+               FontAttributes="Bold"
+               TextColor="Pink"/>
+
+                        <Label Text="ใช้ได้กับรถไฟเกือบทุกสาย"
+               FontSize="14"
+               TextColor="#666"/>
+
+                        <Label FontSize="13"
+               TextColor="#444"
+               Text="ใช้ขึ้น JR, Metro, Toei • ใช้จ่ายร้านสะดวกซื้อ • เติมเงินได้ที่สถานี"/>
+
+                        <Image Source="pasmo_card.jpg"
+               HeightRequest="180"
+               Aspect="AspectFit"/>
+                    </VerticalStackLayout>
+
+
+
+
+                </Border>
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

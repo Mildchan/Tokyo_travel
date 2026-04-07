@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="pjfn.GamePage"
+    Title="สุ่มเขตโตเกียว"
+    BackgroundColor="#F9FAFB">
+
+    <VerticalStackLayout Padding="20" Spacing="24">
+
+        <!-- HEADER -->
+        <VerticalStackLayout Spacing="6">
+            <Label Text="สุ่มเขตโตเกียว"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="#111827"/>
+            <Label Text="กดปุ่มเพื่อสุ่มเขตที่เหมาะกับคุณ"
+                   FontSize="14"
+                   TextColor="#6B7280"/>
+        </VerticalStackLayout>
+
+        <!-- RESULT CARD -->
+        <Border StrokeShape="RoundRectangle 28"
+                BackgroundColor="White"
+                Stroke="#E5E7EB"
+                Padding="24">
+
+            <VerticalStackLayout Spacing="12"
+                                 HorizontalOptions="Center">
+
+                <Label x:Name="AreaEmoji"
+                       Text="🎲"
+                       FontSize="48"
+                       HorizontalTextAlignment="Center"/>
+
+                <Label x:Name="AreaName"
+                       Text="ยังไม่ได้สุ่ม"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       TextColor="#DC2626"
+                       HorizontalTextAlignment="Center"/>
+
+                <Label x:Name="AreaDesc"
+                       Text="กดปุ่มด้านล่างเพื่อสุ่มเขต"
+                       FontSize="14"
+                       TextColor="#374151"
+                       HorizontalTextAlignment="Center"/>
+            </VerticalStackLayout>
+        </Border>
+
+        <!-- ACTION -->
+        <Button Text="สุ่มเขต"
+                BackgroundColor="#DC2626"
+                TextColor="White"
+                CornerRadius="24"
+                FontSize="18"
+                Clicked="RandomArea"/>
+
+        <Button Text="กลับหน้าหลัก"
+                BackgroundColor="#111827"
+                TextColor="White"
+                CornerRadius="24"
+                Clicked="GoHome"/>
+
+    </VerticalStackLayout>
+</ContentPage>
+
+
+
+

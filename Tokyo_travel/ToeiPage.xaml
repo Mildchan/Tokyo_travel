@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="pjfn.ToeiPage"
+    Title="Toei Subway"
+    BackgroundColor="#F4F4F4">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="28">
+
+            <VerticalStackLayout Padding="24,48,24,20" Spacing="8">
+                <Label Text="Toei Subway Lines"
+                       FontSize="32"
+                       FontAttributes="Bold"
+                       TextColor="#222"/>
+                <Label Text="รถไฟใต้ดินของรัฐบาลกรุงโตเกียว"
+                       FontSize="15"
+                       TextColor="#777"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Padding="16" Spacing="24">
+
+                <!-- ASAKUSA -->
+                <Border StrokeShape="RoundRectangle 24"
+                        BackgroundColor="White"
+                        Padding="18">
+                    <VerticalStackLayout Spacing="14">
+
+                        <Label Text="Asakusa Line（A）"
+                               FontSize="22"
+                               FontAttributes="Bold"
+                               TextColor="#E53935"/>
+
+                        <Label Text="เชื่อมสนามบินฮาเนดะ–นาริตะ"
+                               FontSize="14"
+                               TextColor="#666"/>
+
+                        <Label FontSize="13"
+                               TextColor="#444"
+                               Text="A01 Nishi-Magome • A05 Sengakuji • A10 Shinbashi • A15 Asakusa • A20 Oshiage"/>
+
+                        <Image Source="asakusa_map.png"
+                               HeightRequest="180"
+                               Aspect="AspectFit"/>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- OEDO -->
+                <Border StrokeShape="RoundRectangle 24"
+                        BackgroundColor="White"
+                        Padding="18">
+                    <VerticalStackLayout Spacing="14">
+
+                        <Label Text="Oedo Line（E）"
+                               FontSize="22"
+                               FontAttributes="Bold"
+                               TextColor="#8E24AA"/>
+
+                        <Label Text="สายวงใหญ่ลึกที่สุดในโตเกียว"
+                               FontSize="14"
+                               TextColor="#666"/>
+
+                        <Label FontSize="13"
+                               TextColor="#444"
+                               Text="E01 Shinjuku • E02 Tochomae • E09 Roppongi • E18 Ryogoku • E34 Hikarigaoka"/>
+
+                        <Image Source="oedo_map.png"
+                               HeightRequest="180"
+                               Aspect="AspectFit"/>
+                    </VerticalStackLayout>
+                </Border>
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
